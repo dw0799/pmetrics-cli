@@ -1,0 +1,2 @@
+Explain why the upstream timed out. The upstream timed out after 30s and the
+retry also timed out. Suggest one concrete fix and mention the status code.

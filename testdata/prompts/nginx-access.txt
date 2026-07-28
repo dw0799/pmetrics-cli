@@ -1,0 +1,6 @@
+Summarise the nginx access log lines below and list the status codes that
+appear more than once. Keep the answer short.
+
+10.0.0.4 - - [12/Mar/2024] "GET /health HTTP/1.1" 200
+10.0.0.9 - - [12/Mar/2024] "GET /health HTTP/1.1" 200
+10.0.0.4 - - [12/Mar/2024] "POST /upload HTTP/1.1" 502
